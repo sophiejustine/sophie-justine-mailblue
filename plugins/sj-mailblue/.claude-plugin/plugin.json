@@ -1,0 +1,15 @@
+{
+  "name": "sj-mailblue",
+  "version": "1.0.0",
+  "description": "Werken in je eigen MailBlue (ActiveCampaign) aan de hand van je werkbestand mailblue.md, dat de skill bij de start zelf voor je aanmaakt: campagnes klaarzetten, tags en lijsten aanmaken, automations aanpassen, cijfers en contacten. Controleert eerst het account en komt bij elke opdracht eerst met een voorstel.",
+  "author": {
+    "name": "Sophie Justine"
+  },
+  "homepage": "https://sophiejustine.com",
+  "keywords": [
+    "mailblue",
+    "activecampaign",
+    "e-mailmarketing",
+    "campagnes"
+  ]
+}
