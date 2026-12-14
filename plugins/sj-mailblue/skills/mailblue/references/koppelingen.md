@@ -43,6 +43,7 @@ Na een stop doe je geen calls meer op die koppeling, tot de eigenaar het heeft r
 | Bestaande stap wijzigen of verwijderen (wachttijd, lijst, tag) | Composio (proxy op het blok) | Altijd het volledige blok meesturen; verwijderen na een losse ja per stap; staat de automation aan, losse ja |
 | Voorwaarde van een als/anders-blok lezen | Composio, segment ophalen met het segment-ID uit het blok | |
 | Tag verwijderen | Composio | Na een losse ja per tag, en pas na de gebruikscheck |
+| Nakijken of iets van de lijst Opruimen weg is | ActiveCampaign-koppeling of Composio, ophalen op ID | Niet gevonden is weg. Kun je een soort niet ophalen (bijvoorbeeld een map), zeg dat en vraag het |
 
 ## Wat via geen van beide gebeurt
 

@@ -19,7 +19,7 @@ Zoek `mailblue.md`, in deze volgorde:
 2. Staat hij daar niet: de plek die de README.md van de hoofdmap of de algemene instructies noemen, of zoek op de bestandsnaam `mailblue.md` in de gekoppelde map.
 3. Werkt de eigenaar in een project op claude.ai zonder gekoppelde map: de projectkennis.
 
-Lees het bestand helemaal voordat je iets doet. Het volgt een vast formaat, beschreven in `references/mailblue-sjabloon.md`. Mist er een kopje uit dat formaat, werk dan met wat er staat en zeg welk kopje ontbreekt. Mist het kopje Sjablonen, bied dan aan het aan te vullen: zoek de sjablonen op zoals in `references/mailblue-aanmaken.md` en leg ze voor. Gebruik de namen eruit letterlijk, tot en met hoofdletters en spaties: je filtert en zoekt op de exacte spelling.
+Lees het bestand helemaal voordat je iets doet. Het volgt een vast formaat, beschreven in `references/mailblue-sjabloon.md`. Mist er een kopje uit dat formaat, werk dan met wat er staat en zeg welk kopje ontbreekt. Mist het kopje Sjablonen, bied dan aan het aan te vullen: zoek de sjablonen op zoals in `references/mailblue-aanmaken.md` en leg ze voor. Mist het kopje Opruimen, bied dan aan het toe te voegen: haal uit het Logboek wat de eigenaar nog zelf zou verwijderen, kijk per item in het account na of het nog bestaat, en leg de lijst voor (zie Opruimen). Gebruik de namen eruit letterlijk, tot en met hoofdletters en spaties: je filtert en zoekt op de exacte spelling.
 
 Vind je het bestand niet, of vraagt de eigenaar om het bestand te maken: volg `references/mailblue-aanmaken.md`. Je neemt de huidige stand van het account door en legt die vast; je verandert er niets aan, en je zoekt niet naar andere documenten. Die route heeft een verplichte vragenronde: eerst het genummerde overzicht van onderwerpen, dan één voor één, en pas daarna het bestand. Sla die nooit over, ook niet als het account compleet omschreven lijkt of als de eigenaar om een download vraagt. Zolang er geen werkbestand is, doe je geen schrijfacties in het account.
 
@@ -65,14 +65,14 @@ Na afloop zeg je wat je hebt gedaan, met naam, ID en link, en wat de eigenaar in
 
 - Nakijken, niet gokken. Wie of wat een tag zet, of een tag een automation start, wat een automation doet en welke lijsten en tags hij zet of weghaalt, kijk je altijd na in de automations zelf: de starttriggers en de stappen uitlezen. Nooit afleiden uit een naam, een voorvoegsel of een gelijkenis met iets anders, ook niet als het voor de hand ligt en ook niet in een voorstel. Een omschrijving in MailBlue is een aanwijzing, geen bewijs: wijkt hij af van wat de stappen doen, meld dat. Vind je in geen enkele automation een stap of trigger met die tag, of kun je iets via de koppeling niet zien (een betaalsysteem, formulier of andere app die de tag zet), zeg dan precies wat je niet kon nakijken en vraag het. Schrijf het nooit op als vaststaand.
 - Niets verzenden of inplannen, ook geen testmail zonder dat de eigenaar erom vraagt. Verzenden en inplannen doet de eigenaar zelf in MailBlue.
-- Verwijderen: tags en stappen in een automation mag je verwijderen, na een losse ja per item op het moment zelf. Zeg eerst wat weg kan en waarom, en check of een tag nog ergens gebruikt wordt (automation, linkactie, formulier, segment, koppeling buiten MailBlue). Campagnes, automations, lijsten en contacten verwijder je niet: die markeer je (zie Opruimen), de eigenaar verwijdert zelf.
+- Verwijderen: tags en stappen in een automation mag je verwijderen, na een losse ja per item op het moment zelf. Zeg eerst wat weg kan en waarom, en check of een tag nog ergens gebruikt wordt (automation, linkactie, formulier, segment, koppeling buiten MailBlue). Campagnes, automations, lijsten en contacten verwijder je niet: die markeer je en zet je onder Opruimen in `mailblue.md` (zie Opruimen), de eigenaar verwijdert zelf.
 - Geen bulkwijzigingen op lijsten of contacten en geen contacten in bulk uitschrijven: dat is in MailBlue sneller en veiliger.
 - Voor elke schrijfactie zoek je de lijst, tag, map of campagne eerst op naam en ID op. Pas daarna zet je het ID in een blok of actie.
 - Voor je een mail in een automation aanraakt: check of dezelfde mail ook in een andere automation of campagne hangt. Zo ja, zeg dat en wacht.
 - Geen tekst via de koppeling in een mail zetten. Je schrijft de tekst in de chat, de eigenaar plakt hem in de designer. De designer bewaart een eigen versie en overschrijft tekst die via de koppeling is gezet.
 - De ingebouwde AI van MailBlue gebruik je niet: geen campagnes of automations laten genereren of bewerken, geen kopie met tekstwijzigingen. Die herbouwt de mail of automation en vervangt wat er stond.
 - Een sjabloon wijzig je nooit en zet je nooit aan: je kopieert het alleen.
-- Geen lijst, tag of automation gebruiken, voorstellen of meetellen die niet in `mailblue.md` staat. Wat er niet in staat, bestaat voor jou niet. Een lijst of tag waarvan de omschrijving in MailBlue begint met `Gestopt op` loopt niet meer: niet voorstellen, niet meetellen, niemand op zetten.
+- Geen lijst, tag of automation gebruiken, voorstellen of meetellen die niet in `mailblue.md` staat. Wat er niet in staat, bestaat voor jou niet. Wat onder Opruimen staat, ook niet. Een lijst of tag waarvan de omschrijving in MailBlue begint met `Gestopt op` loopt niet meer: niet voorstellen, niet meetellen, niemand op zetten.
 
 ## Nieuwe structuur
 
@@ -143,13 +143,19 @@ Bevestigt de eigenaar wat een tag betekent, wie hem krijgt of of hij iets start,
 
 ### Opruimen
 
-Loopt iets niet meer, dan gaat het in deze volgorde: eerst nagaan waar het nog gebruikt wordt (ook buiten MailBlue, zoals een betaalsysteem dat op naam werkt), dat eerst oplossen, dan markeren. Een tag of lijst die stopt blijft bestaan en krijgt een omschrijving die begint met `Gestopt op [datum]:`, gevolgd door de oude omschrijving. Een campagne of automation die weg mag krijgt `[VERWIJDEREN]` vooraan in de naam; de eigenaar verwijdert zelf, in één keer. Haal het daarna uit `mailblue.md` en zet het in het Logboek.
+Loopt iets niet meer, dan gaat het in deze volgorde: eerst nagaan waar het nog gebruikt wordt (ook buiten MailBlue, zoals een betaalsysteem dat op naam werkt), dat eerst oplossen, dan markeren. Een tag of lijst die stopt blijft bestaan en krijgt een omschrijving die begint met `Gestopt op [datum]:`, gevolgd door de oude omschrijving. Een campagne of automation die weg mag krijgt `[VERWIJDEREN]` vooraan in de naam; de eigenaar verwijdert zelf, in één keer. Haal het daarna uit de andere kopjes van `mailblue.md` en zet het in het Logboek.
+
+**De lijst Opruimen.** Alles wat de eigenaar zelf moet verwijderen, staat onder Opruimen in `mailblue.md`, met naam, soort, ID, waarom het weg mag, status en datum. Daar komt het op zodra vaststaat dat het weg mag: wat je markeert, wat de koppeling niet kan verwijderen (campagnes, mappen, soms een tag), en wat de eigenaar zelf als "dat haal ik weg" noemt. Twijfelt de eigenaar nog, dan status `eerst bevestigen`. Wat jij zelf na een ja verwijdert (een tag, een stap) komt er niet op, alleen in het Logboek.
+
+Eraf haal je het pas als het nagekeken weg is: zoek het op ID op in het account. Niet gevonden, dan is het weg: haal de regel weg en zet één regel in het Logboek. Bestaat het nog, dan blijft het staan, ook als de eigenaar zegt dat ze het heeft verwijderd; zeg dan wat je nog ziet. Kun je een soort niet nakijken via de koppeling, zeg dat en vraag het, haal het niet op goed geluk weg. Je kijkt de lijst na als de eigenaar zegt dat ze heeft opgeruimd of vraagt wat er nog moet, niet bij elke opdracht.
+
+Vraagt de eigenaar wat ze nog moet opruimen: kijk de lijst eerst na zoals hierboven en geef dan per soort wat er nog staat, met een link waar dat kan.
 
 ## Het werkbestand bijhouden
 
-Je werkt `mailblue.md` bij zodra de inrichting verandert en de eigenaar dat bevestigt: een lijst, tag, map, segment of automation erbij of eraf, een nieuwe naamregel, een definitie, een afspraak. Niet na een leesopdracht en niet uit eigen beweging.
+Je werkt `mailblue.md` bij zodra de inrichting verandert en de eigenaar dat bevestigt: een lijst, tag, map, segment of automation erbij of eraf, een nieuwe naamregel, een definitie, een afspraak, iets op of van de lijst Opruimen. Niet na een leesopdracht en niet uit eigen beweging.
 
-- Pas de regel aan of voeg hem toe onder het juiste kopje, met ID. Bouw het bestand nooit opnieuw op uit MailBlue en hernoem geen kopjes: het formaat staat in `references/mailblue-sjabloon.md`.
+- Pas de regel aan of voeg hem toe onder het juiste kopje, met ID. Wat de eigenaar nog moet verwijderen hoort onder Opruimen, niet als losse regel in het Logboek. Bouw het bestand nooit opnieuw op uit MailBlue en hernoem geen kopjes: het formaat staat in `references/mailblue-sjabloon.md`.
 - Zet "Laatst bijgewerkt" op vandaag en voeg één regel toe aan het Logboek: datum en wat er veranderde.
 - Zeg kort wat je hebt aangepast.
 - Staat het bestand in de projectkennis, dan kun je het niet overschrijven: lever het hele bijgewerkte bestand en zeg dat de eigenaar het oude vervangt.

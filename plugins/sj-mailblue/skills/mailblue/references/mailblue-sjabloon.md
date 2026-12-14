@@ -22,6 +22,14 @@ Dit bestand beschrijft hoe mijn MailBlue is ingericht. Claude leest het aan het 
 
 - [datum]: bestand aangemaakt na het opschonen van het account.
 
+## Opruimen
+
+Wat ik zelf nog moet verwijderen in MailBlue, omdat Claude het niet mag of de koppeling het niet kan (campagnes, automations, lijsten, contacten, mappen). Claude zet het hier zodra het weg mag en haalt het eraf zodra het nagekeken weg is uit het account. Wat hier staat, gebruikt Claude niet meer.
+
+| Wat | Soort | ID | Waarom weg | Status | Sinds |
+|---|---|---|---|---|---|
+| [naam zoals in MailBlue] | [campagne / automation / lijst / contact / map / tag / mailsjabloon] | [id] | [waarom het weg mag] | [mag weg / eerst bevestigen] | [datum] |
+
 ## Namen
 
 Hoe elk aanbod, elke weggever en elk event overal in MailBlue heet, tot en met hoofdletters en spaties.
@@ -148,7 +156,7 @@ Wat ik zelf doe in MailBlue:
 - mappen op campagnes zetten als ze niet meekwamen met de kopie
 - automations aanzetten en uitzetten, dupliceren of aanmaken, de starttrigger zetten, stappen toevoegen
 - bulkwijzigingen op lijsten en contacten
-- campagnes, automations, lijsten en contacten verwijderen (Claude markeert, ik verwijder; tags en stappen in een automation mag Claude verwijderen na mijn ja per item)
+- campagnes, automations, lijsten en contacten verwijderen (Claude markeert en zet het onder Opruimen, ik verwijder; tags en stappen in een automation mag Claude verwijderen na mijn ja per item)
 
 Wat Claude nooit doet:
 - iets verzenden of inplannen, ook geen testmail zonder dat ik erom vraag

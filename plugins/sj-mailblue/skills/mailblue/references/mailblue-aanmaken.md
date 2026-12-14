@@ -18,7 +18,7 @@ Account en koppeling zoek je zelf uit:
 - Zie je in Composio meer dan één ActiveCampaign-verbinding, kies dan de verbinding die op hetzelfde account zit (controleer met één leescall op de lijsten). Kun je dat niet vaststellen, vraag dan welke van haar is. Welke verbinding het is, en dat het niet de standaardverbinding is, zet je in het bestand onder Composio-verbinding, niet in de chat.
 - Klopt het account niet met wat de eigenaar zei: stop.
 
-Staat er op een plek uit Stap 1 van de skill al een `mailblue.md`, lees die dan eerst en neem over wat nog klopt met het account (betekenis van tags, definities, sjablonen, afspraken, het logboek). Zoek daarvoor alleen op de bestandsnaam `mailblue.md`, niet naar andere documenten.
+Staat er op een plek uit Stap 1 van de skill al een `mailblue.md`, lees die dan eerst en neem over wat nog klopt met het account (betekenis van tags, definities, sjablonen, afspraken, het logboek, de lijst Opruimen). Staan er in het logboek dingen die de eigenaar nog zelf zou verwijderen, kijk dan per item op ID na of het nog bestaat; wat nog bestaat gaat naar onderwerp Opruimen, wat weg is niet. Zoek daarvoor alleen op de bestandsnaam `mailblue.md`, niet naar andere documenten.
 
 ## 2. Uitlezen, alleen lezen
 
@@ -29,7 +29,8 @@ Haal op:
 - mappen (labels) met ID;
 - segmenten die ze zelf gemaakt heeft, met ID en voorwaarde;
 - de laatste campagnes per voorvoegsel, om de naamregel, de basis, de lijst en de uitsluitingen per soort te zien;
-- sjablonen: automations en campagnes die als basis voor iets nieuws dienen (meestal uit, met SJABLOON of TEMPLATE in de naam of in een eigen map), en de opgeslagen mailsjablonen.
+- sjablonen: automations en campagnes die als basis voor iets nieuws dienen (meestal uit, met SJABLOON of TEMPLATE in de naam of in een eigen map), en de opgeslagen mailsjablonen;
+- campagnes en automations met `[VERWIJDEREN]` vooraan in de naam: die wachten op opruimen.
 
 Laat weg: lijsten en tags waarvan de omschrijving begint met `Gestopt op` of `ARCHIEF`, en de automatische segmenten `Segment van ...`. Sjablonen laat je niet weg, ook al staan ze uit.
 
@@ -51,6 +52,7 @@ In deze volgorde:
 8. **Sjablonen.** Per soort ding dat de eigenaar bouwt (nieuwsbrief, funnel voor een weggever, verkoop van een nieuw aanbod): stel het sjabloon voor dat je vond, hoe de kopie heet en wat er altijd in moet blijven staan. Twijfel je of iets een sjabloon is, vraag het.
 9. **Standaard voor een nieuwe lijst.** Stel voor wat op de hoofdlijsten staat (website, herinneringstekst, meldingen) en vraag of dat de standaard is.
 10. **Afspraken.** Wat de eigenaar zelf doet in MailBlue vul je in zoals in het sjabloon en laat je alleen bevestigen. Wat Claude nooit doet vul je in met de vaste grenzen uit het sjabloon, nooit met "geen". Vraag of ze daar iets aan wil toevoegen.
+11. **Opruimen.** Alleen als er iets is: wat met `[VERWIJDEREN]` gemarkeerd is, en wat uit een bestaand werkbestand nog bestaat en weg zou moeten. Zet het onder elkaar met soort en waarom, en vraag per item of het weg mag of dat ze nog twijfelt. Je verwijdert niets en stelt geen nieuwe dingen voor om op te ruimen.
 
 ## 4. Schrijven
 
@@ -61,6 +63,7 @@ Begin hier pas als alle onderwerpen uit het genummerde overzicht langs zijn gewe
 - Wat onbekend blijft of nog niet is afgesproken: `[INVULLEN: wat er ontbreekt]`. Niets verzinnen, geen voorbeeldwaarden uit het sjabloon laten staan.
 - Bovenaan: Account, Controlelijst (LEADS met zijn ID, of anders de grootste lijst), Koppelingen, Composio-verbinding.
 - Logboek: één regel met vandaag en "bestand aangemaakt".
+- Opruimen: wat uit onderwerp 11 kwam, of één regel "geen".
 
 Waar het bestand komt:
 - Gekoppelde map: `Fundament/systeem/mailblue.md`. Bestaat `Fundament/systeem/` niet, vraag dan waar het moet en zet het daar. Staat er al een `mailblue.md`, overschrijf het niet: zet het nieuwe bestand ernaast (`mailblue-nieuw.md`), zeg wat er anders is en laat de eigenaar kiezen welk blijft.
@@ -69,7 +72,7 @@ Waar het bestand komt:
 ## 5. Afronden
 
 Laat kort zien:
-- hoeveel lijsten, tags, automations, mappen en segmenten erin staan;
+- hoeveel lijsten, tags, automations, mappen en segmenten erin staan, en hoeveel items onder Opruimen;
 - alle `[INVULLEN]`-plekken onder elkaar, met de zin dat ze die later kan aanvullen;
 - waar het account afwijkt van de naamregels uit het sjabloon, alleen ter informatie: je past niets aan.
 
